@@ -31,6 +31,6 @@ I also run **Pawan’s Code Lab**, where I share practical coding tutorials, deb
 ### Let's Connect
 Need a custom website, a quick Laravel bug fix, or educational coding content?
 - **Instagram:** [Follow Pawan’s Code Lab](https://www.instagram.com/pawanscodelabs/)
-- **YouTube:** Pawan’s Code Lab
+- **YouTube:** [Pawan’s Code Lab](https://www.youtube.com/@PawanCodeLabs)
 - **Email:**pawancodelabs@gmail.com
 - **LinkedIn:** www.linkedin.com/in/pawan-raj-764935143
